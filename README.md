@@ -10,7 +10,6 @@
 - 🌐 I build websites and landing pages with clean, maintainable HTML / CSS / JavaScript
 - 📱 I build mobile apps with React Native & Expo, and earlier with Kotlin / Java
 - 🎮 Side quest: a 3D hide-and-seek game in **Godot 4**
-- 📈 I like making small trading tools: order-flow simulators, options gamma / max-pain analyzers
 - 🌱 Currently learning: game dev & data tooling with Python
 
 ### 🛠️ Tech stack
@@ -33,8 +32,6 @@
 | Project | What it is | Tech |
 |---|---|---|
 | [**rn-movie-app**](https://github.com/haulv171001/rn-movie-app) | Movie finder app with extensive search | React Native · Expo · TypeScript · Appwrite |
-| [**whalealertsignalxau**](https://github.com/haulv171001/whalealertsignalxau) · [demo](https://haulv171001.github.io/whalealertsignalxau/) | Gamma / Max-Pain analyzer for XAU options data | JavaScript |
-| [**trade**](https://github.com/haulv171001/trade) · [demo](https://haulv171001.github.io/trade/) | Order-flow simulator with DOM / order book and tape | HTML · JavaScript |
 
 ### 📊 GitHub stats
 
