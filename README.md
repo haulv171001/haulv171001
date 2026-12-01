@@ -35,7 +35,7 @@
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**Trốn Tìm 3D**](https://github.com/haulv171001/tron-tim-3d) | Multiplayer 3D hide-and-seek in the browser: 11 maps, 6 villains, PC & mobile | Godot 4 · GDScript · WebSocket |
+| [**Trốn Tìm 3D**](https://github.com/haulv171001/tron-tim-3d) | Multiplayer 3D hide-and-seek in the browser: 10 maps, 6 villains, PC & mobile | Godot 4 · GDScript · WebSocket |
 | [**rn-movie-app**](https://github.com/haulv171001/rn-movie-app) | Movie finder app with extensive search | React Native · Expo · TypeScript · Appwrite |
 
 ### 📊 GitHub stats
