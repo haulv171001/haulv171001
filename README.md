@@ -9,7 +9,7 @@
 
 - 🌐 I build websites and landing pages with clean, maintainable HTML / CSS / JavaScript
 - 📱 I build mobile apps with React Native & Expo, and earlier with Kotlin / Java
-- 🎮 Side quest: a 3D hide-and-seek game in **Godot 4**
+- 🎮 Side quest: [**Trốn Tìm 3D**](https://github.com/haulv171001/tron-tim-3d), a multiplayer hide-and-seek game in **Godot 4**
 - 🌱 Currently learning: game dev & data tooling with Python
 
 ### 🛠️ Tech stack
@@ -35,6 +35,7 @@
 
 | Project | What it is | Tech |
 |---|---|---|
+| [**Trốn Tìm 3D**](https://github.com/haulv171001/tron-tim-3d) | Multiplayer 3D hide-and-seek in the browser: 11 maps, 6 villains, PC & mobile | Godot 4 · GDScript · WebSocket |
 | [**rn-movie-app**](https://github.com/haulv171001/rn-movie-app) | Movie finder app with extensive search | React Native · Expo · TypeScript · Appwrite |
 
 ### 📊 GitHub stats
