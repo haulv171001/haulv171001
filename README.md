@@ -27,13 +27,13 @@
 | Project | What it is | Tech |
 |---|---|---|
 | [**Trốn Tìm 3D**](https://github.com/haulv171001/tron-tim-3d) | Multiplayer 3D hide-and-seek in the browser: 10 maps, 6 villains, PC & mobile | Godot 4 · GDScript · WebSocket |
-| [**Quick Notes**](https://github.com/haulv171001/quick-notes) | Chrome extension: rich-text notepad in the side panel with tabs, dark mode, export / import | JavaScript · Chrome MV3 · Quill |
+| [**Quick Notes**](https://github.com/haulv171001/quick-notes-demo) | Chrome extension: rich-text notepad in the side panel with tabs, dark mode, export / import | JavaScript · Chrome MV3 · Quill |
 | [**rn-movie-app**](https://github.com/haulv171001/rn-movie-app) | Movie finder app with extensive search | React Native · Expo · TypeScript · Appwrite |
 
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/haulv171001/tron-tim-3d"><img src="https://raw.githubusercontent.com/haulv171001/tron-tim-3d/main/images/banner.png" alt="Trốn Tìm 3D" /></a><br/><sub><b>Trốn Tìm 3D</b> — multiplayer hide-and-seek</sub></td>
-    <td width="50%"><a href="https://github.com/haulv171001/quick-notes"><img src="images/quick-notes.jpg" alt="Quick Notes Chrome extension" /></a><br/><sub><b>Quick Notes</b> — side panel notepad for Chrome</sub></td>
+    <td width="50%"><a href="https://github.com/haulv171001/quick-notes-demo"><img src="images/quick-notes.jpg" alt="Quick Notes Chrome extension" /></a><br/><sub><b>Quick Notes</b> — side panel notepad for Chrome</sub></td>
   </tr>
 </table>
 
